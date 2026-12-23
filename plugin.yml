@@ -1,0 +1,14 @@
+name: LightSMP
+version: '1.1'
+main: me.light.LightPlugin
+api-version: '1.21.11'
+commands:
+  light:
+    description: Light gems
+    usage: "/light [accept | deny | gui [player] | info | give <player> <color> | set <player> <-5..5> | tier <player> <1|2> | item <player> <upgrader|revive|energy>]"
+  ebtibandit:
+    description: Admin panel
+    aliases: [ebtbandit]
+permissions:
+  light.admin:
+    default: op

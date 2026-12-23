@@ -1,0 +1,4 @@
+# false = only deaths caused by players dim your light
+all-deaths-dim: true
+# client-side real glow around light holders
+real-glow: true
